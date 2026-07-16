@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #0A192F;
+  --color-brand-green: #0D3B2E;
+  --color-brand-orange: #F97316;
+  --color-charcoal: #111111;
+  --color-offwhite: #F8F9FA;
+  --font-sans: var(--font-plus-jakarta), "Inter", sans-serif;
+  --font-serif: var(--font-playfair), "Georgia", serif;
+}
+
+@layer base {
+  :root {
+    --background: var(--color-offwhite);
+    --foreground: var(--color-charcoal);
+  }
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
